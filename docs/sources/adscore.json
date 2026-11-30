@@ -1,5 +1,5 @@
 {
-  "measuredAt": "2026-11-23T12:43:14.236Z",
+  "measuredAt": "2026-11-30T13:43:58.536Z",
   "seconds": 25,
   "tiers": {
     "cinesrc": {
@@ -8,15 +8,15 @@
       "navigations": 0,
       "adRequests": 3,
       "sandbox": true,
-      "firstPlay": 3.625
+      "firstPlay": 2.78
     },
     "vidlink": {
-      "tier": 4,
-      "popups": 2,
+      "tier": 3,
+      "popups": 1,
       "navigations": 0,
-      "adRequests": 21,
+      "adRequests": 20,
       "sandbox": false,
-      "firstPlay": 99
+      "firstPlay": 1.85
     },
     "vidy": {
       "tier": 2,
@@ -24,7 +24,7 @@
       "navigations": 0,
       "adRequests": 0,
       "sandbox": false,
-      "firstPlay": 7.431
+      "firstPlay": 6.882
     }
   },
   "results": [
@@ -37,12 +37,12 @@
       "intent": 0,
       "adRequests": 3,
       "adHosts": [
-        "usrpubtrk.com",
-        "adexchangerapid.com"
+        "adexchangerapid.com",
+        "usrpubtrk.com"
       ],
       "requests": 70,
-      "firstEvent": 3.097,
-      "firstPlay": 3.625,
+      "firstEvent": 2.748,
+      "firstPlay": 3.284,
       "events": 91,
       "error": null,
       "eventTypes": [
@@ -64,10 +64,10 @@
         "usrpubtrk.com",
         "adexchangerapid.com"
       ],
-      "requests": 77,
-      "firstEvent": 4.363,
-      "firstPlay": 4.979,
-      "events": 87,
+      "requests": 78,
+      "firstEvent": 2.183,
+      "firstPlay": 2.78,
+      "events": 91,
       "error": null,
       "eventTypes": [
         "cinesrc:sourceused",
@@ -89,24 +89,26 @@
         "www.googletagmanager.com",
         "static.cloudflareinsights.com",
         "www.clarity.ms",
-        "usrpubtrck.com",
         "c.adsco.re",
+        "usrpubtrck.com",
+        "lpxazxdyaqll.l4.adsco.re",
+        "lpxazxdyaqll.n4.adsco.re",
+        "lpxazxdyaqll.s4.adsco.re",
         "rapidadexchange.com",
-        "nfsfgzu2nggy.l4.adsco.re",
-        "nfsfgzu2nggy.n4.adsco.re",
-        "nfsfgzu2nggy.s4.adsco.re",
         "adsco.re",
         "4.adsco.re",
         "6.adsco.re",
         "c.bing.com"
       ],
-      "requests": 73,
-      "firstEvent": 1.679,
+      "requests": 93,
+      "firstEvent": 1.377,
       "firstPlay": null,
-      "events": 13,
+      "events": 39,
       "error": null,
       "eventTypes": [
         "",
+        "PLAYER_EVENT:play",
+        "PLAYER_EVENT:timeupdate",
         "MEDIA_DATA"
       ],
       "refused": true
@@ -125,18 +127,18 @@
         "static.cloudflareinsights.com",
         "www.clarity.ms",
         "c.bing.com",
-        "usrpubtrck.com",
         "c.adsco.re",
-        "zx0zsblq1a6x.l4.adsco.re",
-        "zx0zsblq1a6x.n4.adsco.re",
-        "zx0zsblq1a6x.s4.adsco.re",
-        "rapidadexchange.com",
+        "oxwgrl8mqujm.l4.adsco.re",
+        "oxwgrl8mqujm.n4.adsco.re",
+        "oxwgrl8mqujm.s4.adsco.re",
         "adsco.re",
         "4.adsco.re",
-        "6.adsco.re"
+        "6.adsco.re",
+        "usrpubtrck.com",
+        "rapidadexchange.com"
       ],
-      "requests": 89,
-      "firstEvent": 1.543,
+      "requests": 90,
+      "firstEvent": 1.12,
       "firstPlay": null,
       "events": 13,
       "error": null,
@@ -161,8 +163,8 @@
         "www.clarity.ms",
         "c.bing.com"
       ],
-      "requests": 49,
-      "firstEvent": 1.594,
+      "requests": 52,
+      "firstEvent": 0.995,
       "firstPlay": null,
       "events": 1,
       "error": null,
@@ -174,34 +176,37 @@
       "id": "vidlink-open",
       "kind": "movie",
       "sandbox": "none",
-      "popups": 2,
+      "popups": 1,
       "topNav": 0,
       "intent": 0,
-      "adRequests": 21,
+      "adRequests": 20,
       "adHosts": [
         "mc.yandex.ru",
         "www.googletagmanager.com",
         "static.cloudflareinsights.com",
         "www.clarity.ms",
+        "c.bing.com",
         "c.adsco.re",
-        "usrpubtrck.com",
-        "wfhuqqzatjwk.l4.adsco.re",
-        "wfhuqqzatjwk.n4.adsco.re",
-        "wfhuqqzatjwk.s4.adsco.re",
-        "rapidadexchange.com",
+        "w72o4nfmxmic.l4.adsco.re",
+        "w72o4nfmxmic.n4.adsco.re",
+        "w72o4nfmxmic.s4.adsco.re",
         "adsco.re",
         "4.adsco.re",
         "6.adsco.re",
-        "c.bing.com"
+        "usrpubtrck.com",
+        "rapidadexchange.com"
       ],
-      "requests": 83,
-      "firstEvent": 1.755,
-      "firstPlay": null,
-      "events": 13,
+      "requests": 90,
+      "firstEvent": 1.06,
+      "firstPlay": 1.85,
+      "events": 22,
       "error": null,
       "eventTypes": [
         "",
-        "MEDIA_DATA"
+        "PLAYER_EVENT:play",
+        "PLAYER_EVENT:timeupdate",
+        "MEDIA_DATA",
+        "PLAYER_EVENT:pause"
       ]
     },
     {
@@ -214,8 +219,8 @@
       "adRequests": 0,
       "adHosts": [],
       "requests": 118,
-      "firstEvent": 2.717,
-      "firstPlay": 7.726,
+      "firstEvent": 2.191,
+      "firstPlay": 7.194,
       "events": 26,
       "error": null,
       "eventTypes": [
@@ -234,8 +239,8 @@
       "adRequests": 0,
       "adHosts": [],
       "requests": 121,
-      "firstEvent": 2.429,
-      "firstPlay": 7.431,
+      "firstEvent": 1.88,
+      "firstPlay": 6.882,
       "events": 26,
       "error": null,
       "eventTypes": [
@@ -254,9 +259,9 @@
       "adRequests": 0,
       "adHosts": [],
       "requests": 56,
-      "firstEvent": 2.571,
-      "firstPlay": 7.57,
-      "events": 27,
+      "firstEvent": 2.016,
+      "firstPlay": 8.122,
+      "events": 28,
       "error": null,
       "eventTypes": [
         "MEDIA_DATA",
