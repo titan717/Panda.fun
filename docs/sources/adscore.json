@@ -1,5 +1,5 @@
 {
-  "measuredAt": "2026-12-21T10:37:56.950Z",
+  "measuredAt": "2026-12-28T11:32:54.796Z",
   "seconds": 25,
   "tiers": {
     "cinesrc": {
@@ -8,7 +8,7 @@
       "navigations": 0,
       "adRequests": 3,
       "sandbox": true,
-      "firstPlay": 3.098
+      "firstPlay": 2.641
     },
     "vidlink": {
       "tier": 3,
@@ -16,7 +16,7 @@
       "navigations": 0,
       "adRequests": 19,
       "sandbox": false,
-      "firstPlay": 1.537
+      "firstPlay": 1.564
     },
     "vidy": {
       "tier": 2,
@@ -24,7 +24,7 @@
       "navigations": 0,
       "adRequests": 0,
       "sandbox": false,
-      "firstPlay": 6.91
+      "firstPlay": 6.993
     }
   },
   "results": [
@@ -40,10 +40,10 @@
         "usrpubtrk.com",
         "adexchangerapid.com"
       ],
-      "requests": 70,
-      "firstEvent": 2.581,
-      "firstPlay": 3.098,
-      "events": 91,
+      "requests": 69,
+      "firstEvent": 2.903,
+      "firstPlay": 3.421,
+      "events": 92,
       "error": null,
       "eventTypes": [
         "cinesrc:sourceused",
@@ -61,13 +61,13 @@
       "intent": 0,
       "adRequests": 3,
       "adHosts": [
-        "usrpubtrk.com",
-        "adexchangerapid.com"
+        "adexchangerapid.com",
+        "usrpubtrk.com"
       ],
-      "requests": 77,
-      "firstEvent": 3.352,
-      "firstPlay": 4.132,
-      "events": 87,
+      "requests": 74,
+      "firstEvent": 2.144,
+      "firstPlay": 2.641,
+      "events": 92,
       "error": null,
       "eventTypes": [
         "cinesrc:sourceused",
@@ -83,24 +83,25 @@
       "popups": 0,
       "topNav": 0,
       "intent": 0,
-      "adRequests": 19,
+      "adRequests": 22,
       "adHosts": [
         "mc.yandex.ru",
         "www.googletagmanager.com",
         "static.cloudflareinsights.com",
         "www.clarity.ms",
+        "k.clarity.ms",
         "usrpubtrck.com",
         "c.adsco.re",
-        "d0jxpdttlhgx.l4.adsco.re",
-        "d0jxpdttlhgx.n4.adsco.re",
-        "d0jxpdttlhgx.s4.adsco.re",
+        "ht04swkozncc.l4.adsco.re",
+        "ht04swkozncc.n4.adsco.re",
+        "ht04swkozncc.s4.adsco.re",
         "adsco.re",
         "4.adsco.re",
         "6.adsco.re",
         "c.bing.com"
       ],
-      "requests": 94,
-      "firstEvent": 1.132,
+      "requests": 93,
+      "firstEvent": 1.324,
       "firstPlay": null,
       "events": 59,
       "error": null,
@@ -129,23 +130,23 @@
         "c.bing.com",
         "usrpubtrck.com",
         "c.adsco.re",
-        "aspwhmjqbwkz.l4.adsco.re",
-        "aspwhmjqbwkz.n4.adsco.re",
-        "aspwhmjqbwkz.s4.adsco.re",
+        "jafje79vxuuu.l4.adsco.re",
+        "jafje79vxuuu.n4.adsco.re",
+        "jafje79vxuuu.s4.adsco.re",
         "adsco.re",
         "4.adsco.re",
         "6.adsco.re"
       ],
-      "requests": 94,
-      "firstEvent": 1.286,
+      "requests": 95,
+      "firstEvent": 1.214,
       "firstPlay": null,
       "events": 58,
       "error": null,
       "eventTypes": [
         "",
-        "sr",
         "PLAYER_EVENT:play",
         "PLAYER_EVENT:timeupdate",
+        "sr",
         "MEDIA_DATA"
       ],
       "refused": true
@@ -160,13 +161,13 @@
       "adRequests": 7,
       "adHosts": [
         "mc.yandex.ru",
-        "www.googletagmanager.com",
         "static.cloudflareinsights.com",
+        "www.googletagmanager.com",
         "www.clarity.ms",
         "c.bing.com"
       ],
-      "requests": 50,
-      "firstEvent": 1.004,
+      "requests": 48,
+      "firstEvent": 1.047,
       "firstPlay": null,
       "events": 21,
       "error": null,
@@ -190,25 +191,26 @@
         "www.clarity.ms",
         "usrpubtrck.com",
         "c.adsco.re",
-        "ajdknfwanjsl.l4.adsco.re",
-        "ajdknfwanjsl.n4.adsco.re",
-        "ajdknfwanjsl.s4.adsco.re",
+        "enow9gi1wb0e.l4.adsco.re",
+        "enow9gi1wb0e.n4.adsco.re",
+        "enow9gi1wb0e.s4.adsco.re",
         "adsco.re",
         "4.adsco.re",
         "6.adsco.re",
         "c.bing.com"
       ],
       "requests": 95,
-      "firstEvent": 1.211,
-      "firstPlay": 1.537,
-      "events": 53,
+      "firstEvent": 1.217,
+      "firstPlay": 1.564,
+      "events": 60,
       "error": null,
       "eventTypes": [
         "",
+        "PLAYER_EVENT:play",
         "PLAYER_EVENT:timeupdate",
         "sr",
         "MEDIA_DATA",
-        "PLAYER_EVENT:play"
+        "PLAYER_EVENT:pause"
       ]
     },
     {
@@ -221,8 +223,8 @@
       "adRequests": 0,
       "adHosts": [],
       "requests": 77,
-      "firstEvent": 2.112,
-      "firstPlay": 8.058,
+      "firstEvent": 2.187,
+      "firstPlay": 7.198,
       "events": 27,
       "error": null,
       "eventTypes": [
@@ -240,9 +242,9 @@
       "intent": 0,
       "adRequests": 0,
       "adHosts": [],
-      "requests": 79,
-      "firstEvent": 1.913,
-      "firstPlay": 6.91,
+      "requests": 80,
+      "firstEvent": 1.992,
+      "firstPlay": 6.993,
       "events": 26,
       "error": null,
       "eventTypes": [
@@ -261,9 +263,9 @@
       "adRequests": 0,
       "adHosts": [],
       "requests": 58,
-      "firstEvent": 1.977,
-      "firstPlay": 8.427,
-      "events": 28,
+      "firstEvent": 2.08,
+      "firstPlay": 7.09,
+      "events": 27,
       "error": null,
       "eventTypes": [
         "MEDIA_DATA",
